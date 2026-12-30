@@ -1,0 +1,34 @@
+# Editor state
+/.idea/
+/.vscode/
+/.cache/
+*.swp
+
+# CMake and Ninja
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+/CMakeUserPresets.json
+/compile_commands.json
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/build.ninja
+/.ninja_deps
+/.ninja_log
+
+# Compiler, coverage and profiling output
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.profraw
+*.profdata
+*.gcno
+*.gcda
+/perf.data*
+/heaptrack.*
